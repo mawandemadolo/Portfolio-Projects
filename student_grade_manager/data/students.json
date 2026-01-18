@@ -1,0 +1,16 @@
+{
+    "students": [
+        {
+            "id": "S001",
+            "name": "John Smith",
+            "grade_level": 10,
+            "courses": ["MATH101", "ENG101", "SCI101"]
+        },
+        {
+            "id": "S002",
+            "name": "Emma Wilson",
+            "grade_level": 11,
+            "courses": ["MATH201", "ENG101", "HIST101"]
+        }
+    ]
+}

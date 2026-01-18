@@ -1,0 +1,22 @@
+{
+    "grades": [
+        {
+            "student_id": "S001",
+            "course_code": "MATH101",
+            "assignments": [
+                {"name": "Quiz 1", "score": 85},
+                {"name": "Midterm", "score": 78},
+                {"name": "Final", "score": 92}
+            ]
+        },
+        {
+            "student_id": "S001",
+            "course_code": "ENG101",
+            "assignments": [
+                {"name": "Essay 1", "score": 88},
+                {"name": "Presentation", "score": 95},
+                {"name": "Final Paper", "score": 90}
+            ]
+        }
+    ]
+}

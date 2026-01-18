@@ -1,0 +1,33 @@
+[
+    {
+        "name": "John Smith",
+        "id": "S001",
+        "grade_level": 10,
+        "gpa": 3.0,
+        "courses": [
+            {
+                "name": "Basic Mathematics",
+                "grade": "B",
+                "average": 85.0
+            },
+            {
+                "name": "English Composition",
+                "grade": "A-",
+                "average": 91.0
+            }
+        ]
+    },
+    {
+        "name": "Emma Wilson",
+        "id": "S002",
+        "grade_level": 11,
+        "gpa": 0.0,
+        "courses": [
+            {
+                "name": "English Composition",
+                "grade": "F",
+                "average": 0
+            }
+        ]
+    }
+]

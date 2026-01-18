@@ -1,0 +1,26 @@
+[
+    {
+        "course_name": "Basic Mathematics",
+        "teacher": "Mr. Johnson",
+        "class_average": 85.0,
+        "grade_distribution": {
+            "A": 0,
+            "B": 1,
+            "C": 0,
+            "D": 0,
+            "F": 0
+        }
+    },
+    {
+        "course_name": "English Composition",
+        "teacher": "Ms. Davis",
+        "class_average": 91.0,
+        "grade_distribution": {
+            "A": 1,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "F": 0
+        }
+    }
+]

@@ -1,0 +1,16 @@
+{
+    "courses": [
+        {
+            "code": "MATH101",
+            "name": "Basic Mathematics",
+            "teacher": "Mr. Johnson",
+            "credits": 3
+        },
+        {
+            "code": "ENG101",
+            "name": "English Composition",
+            "teacher": "Ms. Davis",
+            "credits": 3
+        }
+    ]
+}
